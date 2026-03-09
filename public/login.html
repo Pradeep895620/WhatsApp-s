@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Login</title>
+	</head>
+
+	<body>
+
+		<h2>Enter Chat</h2>
+
+		<input id="name" placeholder="Enter name">
+
+		<button onclick="login()">Join Chat</button>
+
+		<script>
+
+			function login(){
+
+				var name=document.getElementById("name").value;
+
+				localStorage.setItem("username",name);
+
+				window.location="index.html";
+
+			}
+
+		</script>
+
+	</body>
+</html>
